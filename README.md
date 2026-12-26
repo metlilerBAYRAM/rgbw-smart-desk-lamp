@@ -18,6 +18,9 @@
 
 ---
 
+> [!WARNING]
+> **Fiziksel Prototip ve Test Durumu:** Bu proje yazılım/EDA ortamında (`KiCad 10.0.9`) **0 ERC**, **0 kritik DRC** ve **0.000 mm** 3-kart çapraz hizalama ile doğrulanmıştır; ancak **henüz fiziksel olarak üretilip (PCB basılıp) gerçek donanım üzerinde test edilmemiştir.** Üretmeyi düşünenlerin ilk enerji testini kademeli olarak (önce sadece Board 1 güç/boost ölçümü, ardından Board 2 `3.3V` kontrolü, en son 3 kart birleştirme şeklinde) yapması önemle tavsiye edilir.
+
 ## Bu Proje Nedir ve Ne İşe Yarar?
 
 Tek bir **3.7V 18650 Li-Ion pil** veya **5V USB-C** ile çalışan, hem **gerçek sıcak beyaz çalışma ışığı (12× 2835 3000K, CRI>80)** hem de **tam renkli RGB efektler (12× 5050 RGB)** üretebilen, **evde toner transfer (ütü) veya UV pozlama ile basılabilen** modüler bir akıllı masa lambasıdır.

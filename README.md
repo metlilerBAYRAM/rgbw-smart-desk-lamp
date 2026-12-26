@@ -1,5 +1,10 @@
 <div align="center">
 
+<p>
+  <strong>🇹🇷 Türkçe</strong> &nbsp;|&nbsp;
+  <a href="README.en.md"><strong>🇬🇧 English</strong></a>
+</p>
+
 # Akıllı RGBW Masa Lambası — 3 Katlı Tek Yüzlü (DIY) KiCad Projesi
 
 **Evde üretilebilen (`F.Cu` tek yüzlü, `0 via`, `0 B.Cu` yol), `64 × 64 mm` üst üste takılan, USB-C şarjlı ve 1S Li-Ion pilli akıllı RGBW masa lambası donanım + yazılım projesi.**

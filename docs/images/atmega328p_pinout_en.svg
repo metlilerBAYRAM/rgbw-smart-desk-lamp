@@ -1,0 +1,57 @@
+<svg viewBox="0 -48 740 432" width="740" height="432" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+<rect x="0" y="-48" width="740" height="432" rx="10" fill="#ffffff"/>
+  <!-- Chip body -->
+  <rect x="275" y="75" width="190" height="185" rx="8" fill="#1e293b" stroke="#0f172a" stroke-width="2.5"/>
+  <circle cx="292" cy="92" r="5" fill="#94a3b8"/>
+  <text x="370" y="156" font-size="14" font-weight="bold" fill="#fff" text-anchor="middle">ATmega328P-AU</text>
+  <text x="370" y="174" font-size="10" fill="#cbd5e1" text-anchor="middle">TQFP-32 (3.3V / 8 MHz)</text>
+  <text x="370" y="191" font-size="9" fill="#93c5fd" text-anchor="middle">Top View (Pin 1 = Top-Left)</text>
+
+  <!-- LEFT SIDE: Pins 1..8 -->
+  <g font-size="8.6">
+    <line x1="255" y1="92"  x2="275" y2="92"  stroke="#475569" stroke-width="3"/><text x="250" y="95"  text-anchor="end"><tspan font-weight="bold" fill="#92400e">1: D3</tspan> — Red PWM (Q_R)</text>
+    <line x1="255" y1="113" x2="275" y2="113" stroke="#475569" stroke-width="3"/><text x="250" y="116" text-anchor="end"><tspan font-weight="bold" fill="#3730a3">2: D4</tspan> — Speed Button (SW2)</text>
+    <line x1="255" y1="134" x2="275" y2="134" stroke="#475569" stroke-width="3"/><text x="250" y="137" text-anchor="end"><tspan font-weight="bold" fill="#334155">3: GND</tspan> — Ground</text>
+    <line x1="255" y1="155" x2="275" y2="155" stroke="#475569" stroke-width="3"/><text x="250" y="158" text-anchor="end"><tspan font-weight="bold" fill="#991b1b">4: VCC</tspan> — 3.3V (MCP1700)</text>
+    <line x1="255" y1="176" x2="275" y2="176" stroke="#475569" stroke-width="3"/><text x="250" y="179" text-anchor="end"><tspan font-weight="bold" fill="#334155">5: GND</tspan> — Ground</text>
+    <line x1="255" y1="197" x2="275" y2="197" stroke="#475569" stroke-width="3"/><text x="250" y="200" text-anchor="end"><tspan font-weight="bold" fill="#991b1b">6: VCC</tspan> — 3.3V (MCP1700)</text>
+    <line x1="255" y1="218" x2="275" y2="218" stroke="#475569" stroke-width="3"/><text x="250" y="221" text-anchor="end"><tspan font-weight="bold" fill="#155e75">7: XTAL1</tspan> — 8 MHz Crystal (Y1)</text>
+    <line x1="255" y1="239" x2="275" y2="239" stroke="#475569" stroke-width="3"/><text x="250" y="242" text-anchor="end"><tspan font-weight="bold" fill="#155e75">8: XTAL2</tspan> — 8 MHz Crystal (Y1)</text>
+  </g>
+
+  <!-- RIGHT SIDE: Pins 24..17 -->
+  <g font-size="8.6">
+    <line x1="465" y1="92"  x2="485" y2="92"  stroke="#475569" stroke-width="3"/><text x="490" y="95" ><tspan font-weight="bold" fill="#3730a3">24: A1</tspan> — Battery LED 60% (D_BAT3)</text>
+    <line x1="465" y1="113" x2="485" y2="113" stroke="#475569" stroke-width="3"/><text x="490" y="116"><tspan font-weight="bold" fill="#3730a3">23: A0</tspan> — Battery LED 80% (D_BAT4)</text>
+    <line x1="465" y1="134" x2="485" y2="134" stroke="#475569" stroke-width="3"/><text x="490" y="137"><tspan font-weight="bold" fill="#166534">22: A7</tspan> — Charge Status (CHRG_ADC)</text>
+    <line x1="465" y1="155" x2="485" y2="155" stroke="#475569" stroke-width="3"/><text x="490" y="158"><tspan font-weight="bold" fill="#334155">21: GND</tspan> — Ground</text>
+    <line x1="465" y1="176" x2="485" y2="176" stroke="#475569" stroke-width="3"/><text x="490" y="179"><tspan font-weight="bold" fill="#64748b">20: AREF</tspan> — 100nF Reference Cap</text>
+    <line x1="465" y1="197" x2="485" y2="197" stroke="#475569" stroke-width="3"/><text x="490" y="200"><tspan font-weight="bold" fill="#166534">19: A6</tspan> — Thermal Sensor (NTC)</text>
+    <line x1="465" y1="218" x2="485" y2="218" stroke="#475569" stroke-width="3"/><text x="490" y="221"><tspan font-weight="bold" fill="#991b1b">18: AVCC</tspan> — Filtered 3.3V (10Ω+100nF)</text>
+    <line x1="465" y1="239" x2="485" y2="239" stroke="#475569" stroke-width="3"/><text x="490" y="242"><tspan font-weight="bold" fill="#3730a3">17: D13</tspan> — ICSP SCK + Bat LED 100%</text>
+  </g>
+
+  <!-- TOP SIDE: Pins 32..25 -->
+  <g font-size="8.2">
+    <line x1="296" y1="58" x2="296" y2="75" stroke="#475569" stroke-width="3"/><text x="296" y="53" transform="rotate(-48 296 53)"><tspan font-weight="bold" fill="#3730a3">32: D2</tspan> Power/Mode (SW1)</text>
+    <line x1="317" y1="58" x2="317" y2="75" stroke="#475569" stroke-width="3"/><text x="317" y="53" transform="rotate(-48 317 53)"><tspan font-weight="bold" fill="#155e75">31: D1</tspan> TXD (CH340C)</text>
+    <line x1="338" y1="58" x2="338" y2="75" stroke="#475569" stroke-width="3"/><text x="338" y="53" transform="rotate(-48 338 53)"><tspan font-weight="bold" fill="#155e75">30: D0</tspan> RXD (CH340C)</text>
+    <line x1="359" y1="58" x2="359" y2="75" stroke="#475569" stroke-width="3"/><text x="359" y="53" transform="rotate(-48 359 53)"><tspan font-weight="bold" fill="#991b1b">29: RST</tspan> Reset + DTR</text>
+    <line x1="380" y1="58" x2="380" y2="75" stroke="#475569" stroke-width="3"/><text x="380" y="53" transform="rotate(-48 380 53)"><tspan font-weight="bold" fill="#166534">28: A5</tspan> USB Wake Sense</text>
+    <line x1="401" y1="58" x2="401" y2="75" stroke="#475569" stroke-width="3"/><text x="401" y="53" transform="rotate(-48 401 53)"><tspan font-weight="bold" fill="#166534">27: A4</tspan> Battery Voltage ADC</text>
+    <line x1="422" y1="58" x2="422" y2="75" stroke="#475569" stroke-width="3"/><text x="422" y="53" transform="rotate(-48 422 53)"><tspan font-weight="bold" fill="#3730a3">26: A3</tspan> Bat LED 20%</text>
+    <line x1="443" y1="58" x2="443" y2="75" stroke="#475569" stroke-width="3"/><text x="443" y="53" transform="rotate(-48 443 53)"><tspan font-weight="bold" fill="#3730a3">25: A2</tspan> Bat LED 40%</text>
+  </g>
+
+  <!-- BOTTOM SIDE: Pins 9..16 -->
+  <g font-size="8.2">
+    <line x1="296" y1="260" x2="296" y2="277" stroke="#475569" stroke-width="3"/><text x="296" y="285" transform="rotate(48 296 285)"><tspan font-weight="bold" fill="#92400e">9: D5</tspan> Green PWM</text>
+    <line x1="317" y1="260" x2="317" y2="277" stroke="#475569" stroke-width="3"/><text x="317" y="285" transform="rotate(48 317 285)"><tspan font-weight="bold" fill="#92400e">10: D6</tspan> Blue PWM</text>
+    <line x1="338" y1="260" x2="338" y2="277" stroke="#475569" stroke-width="3"/><text x="338" y="285" transform="rotate(48 338 285)"><tspan font-weight="bold" fill="#3730a3">11: D7</tspan> Anim Button (SW3)</text>
+    <line x1="359" y1="260" x2="359" y2="277" stroke="#475569" stroke-width="3"/><text x="359" y="285" transform="rotate(48 359 285)"><tspan font-weight="bold" fill="#3730a3">12: D8</tspan> Encoder A</text>
+    <line x1="380" y1="260" x2="380" y2="277" stroke="#475569" stroke-width="3"/><text x="380" y="285" transform="rotate(48 380 285)"><tspan font-weight="bold" fill="#92400e">13: D9</tspan> Warm White PWM</text>
+    <line x1="401" y1="260" x2="401" y2="277" stroke="#475569" stroke-width="3"/><text x="401" y="285" transform="rotate(48 401 285)"><tspan font-weight="bold" fill="#92400e">14: D10</tspan> BOOST_EN</text>
+    <line x1="422" y1="260" x2="422" y2="277" stroke="#475569" stroke-width="3"/><text x="422" y="285" transform="rotate(48 422 285)"><tspan font-weight="bold" fill="#3730a3">15: D11</tspan> MOSI + Enc B</text>
+    <line x1="443" y1="260" x2="443" y2="277" stroke="#475569" stroke-width="3"/><text x="443" y="285" transform="rotate(48 443 285)"><tspan font-weight="bold" fill="#3730a3">16: D12</tspan> MISO + Enc SW</text>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg viewBox="0 0 740 245" width="740" height="245" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.0" y="0.0" width="740.0" height="245.0" rx="10" fill="#ffffff"/>
+    <defs>
+      <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+      </marker>
+    </defs>
+    <!-- Board 3 -->
+    <rect x="35" y="10" width="670" height="52" rx="8" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="52" y="31" font-size="12" font-weight="bold" fill="#92400e">BOARD 3 (ÜST KAT) — LED &amp; TERMAL KARTI (64 × 64 mm)</text>
+    <text x="52" y="49" font-size="10" fill="#78350f">12× Sıcak Beyaz LED + 12× RGB LED + 10k NTC Sıcaklık Sensörü + Bakır Soğutma Kanatları</text>
+
+    <!-- Board 2 -->
+    <rect x="35" y="96" width="670" height="56" rx="8" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+    <text x="52" y="117" font-size="12" font-weight="bold" fill="#1e3a8a">BOARD 2 (ORTA KAT) — BEYİN (ATmega328P) &amp; KULLANICI ARAYÜZÜ (64 × 64 mm)</text>
+    <text x="52" y="135" font-size="10" fill="#1e40af">ATmega328P (8 MHz) + CH340C USB + 2× 3.3V LDO + 3 Buton + EC11 Döner Düğme + 5 Pil LED'i</text>
+
+    <!-- Board 1 -->
+    <rect x="35" y="184" width="670" height="52" rx="8" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+    <text x="52" y="205" font-size="12" font-weight="bold" fill="#991b1b">BOARD 1 (ALT KAT) — GÜÇ, ŞARJ, BMS &amp; 11.4V BOOST KARTI (64 × 64 mm)</text>
+    <text x="52" y="223" font-size="10" fill="#7f1d1d">USB-C (5V) + TP4056 Şarj + DW01A Pil Koruma + MT3608 11.4V Boost + 4× AO3400A LED MOSFET</text>
+
+    <!-- Connector J_PWR (B1 <-> B2) -->
+    <line x1="150" y1="152" x2="150" y2="184" stroke="#dc2626" stroke-width="3.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <rect x="75" y="158" width="150" height="20" rx="4" fill="#fff" stroke="#dc2626"/>
+    <text x="150" y="172" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#991b1b">J_PWR (1×8): Güç, Pil, USB</text>
+
+    <!-- Connector J_PWM (B2 -> B1) -->
+    <line x1="370" y1="152" x2="370" y2="184" stroke="#2563eb" stroke-width="3.5" marker-end="url(#arr)"/>
+    <rect x="285" y="158" width="170" height="20" rx="4" fill="#fff" stroke="#2563eb"/>
+    <text x="370" y="172" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#1e40af">J_PWM (1×4): R/G/B/W PWM</text>
+
+    <!-- Connector J_LED (B1 <-> B2 <-> B3) -->
+    <line x1="595" y1="62" x2="595" y2="184" stroke="#d97706" stroke-width="3.5" marker-start="url(#arr)" marker-end="url(#arr)"/>
+    <rect x="500" y="69" width="190" height="20" rx="4" fill="#fff" stroke="#d97706"/>
+    <text x="595" y="83" font-size="9.5" font-weight="bold" text-anchor="middle" fill="#92400e">J_LED (1×7): 11.4V + LED + NTC</text>
+    <rect x="505" y="158" width="180" height="20" rx="4" fill="#fff" stroke="#d97706"/>
+    <text x="595" y="172" font-size="9" font-weight="bold" text-anchor="middle" fill="#92400e">Uzun Stackable (1,2,3,4,7 geçer)</text>
+  </svg>

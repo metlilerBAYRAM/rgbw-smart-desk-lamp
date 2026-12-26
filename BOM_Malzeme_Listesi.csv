@@ -1,0 +1,39 @@
+Kart,RefDes,Deger / Parca,KiCad Tek Yuzlu El Uretimi Kilifi,Adet,Teknik Ozellik / El Uretimi Notu,Direnc.net / Piyasa Arama Kodu
+Plaket,PCB1..PCB3,Tek Yuzlu FR4 Bakir Plaket (64.0 x 64.0 mm),64.0 x 64.0 mm (1 oz = 35um F.Cu - 0 Via - 0 B.Cu),3,"3 katli ust uste takilan kompakt tasarim; M3 kose delikleri (4,4)-(60,60) mm",Tek Yuzlu Bakir Plaket 70x100 FR4
+Mekanik,H1..H4,M3 Pirinc/Naylon Ara Mesafe (Standoff) + Vida/Somun,M3 (3.2mm Delik - 2 kat arasi 12-15mm),8,"3 karti mekanik olarak sabitlemek icin 4x alt + 4x ust ara mesafe",M3 15mm Pirinc Distans
+Katlar_Arasi,J_PWR (B1+B2),1x8 2.54mm Stackable / Erkek-Disi Header,PinHeader_1x08 + PinSocket_1x08_P2.54mm_Vertical,1,"Pin1=(23.11, 5.0) 90 deg: GND/VSYS/VBAT_DIV/CHRG_ADC/VBUS_5V/USB_DP/USB_DN/BOOST_EN",1x8 2.54mm Disi-Erkek Header
+Katlar_Arasi,J_PWM (B1+B2),1x4 2.54mm Stackable / Erkek-Disi Header,PinHeader_1x04 + PinSocket_1x04_P2.54mm_Vertical,1,"Pin1=(59.0, 28.19) 0 deg: PWM_G/PWM_R/PWM_B/PWM_W",1x4 2.54mm Disi-Erkek Header
+Katlar_Arasi,J_LED (B1+B2+B3),1x7 2.54mm Uzun Bacakli Stackable Header,PinHeader_1x07 + PinSocket_1x07_P2.54mm_Vertical,1,"Pin1=(24.38, 59.0) 90 deg: 3 kat boyunca hizali (Board 2 uzerinden NTC_SENSE + AGND gecer)",1x7 2.54mm Uzun Stackable Header
+Board1_Power_Boost,J_USB / J_USB_MOD,16-Pin SMD Type-C VEYA 2.54mm Type-C Modul,USB_C_14P + PinHeader_1x06_2.54mm,1,"Cift secenekli USB-C girisi",Type-C 16P SMD veya Type-C Breakout
+Board1_Power_Boost,U_ESD,USBLC6-2SC6 USB ESD Koruma,SOT-23-6_Handsoldering,1,"D+/D- ve VBUS ESD korumasi",USBLC6-2SC6 SOT-23-6
+Board1_Power_Boost,D_TVS,SMAJ5.0A TVS Diyot,D_SMA_Handsoldering,1,"USB VBUS asiri gerilim korumasi",SMAJ5.0A SMA
+Board1_Power_Boost,F1,2.0A Resetlenebilir PTC Sigorta,Fuse_1206_HandSolder,1,"USB-C giris akim korumasi",1206 2A PTC Sigorta
+Board1_Power_Boost,U_CHG,TP4056 Li-Ion Sarj Entegresi,SOIC-8-1EP (1.27mm),1,"R_PROG=1.5k ile 800mA sarj, F.Cu GND sogutmali",TP4056 ESOP-8
+Board1_Power_Boost,U_BMS,DW01A Pil Koruma Entegresi,SOT-23-6_Handsoldering,1,"Asiri sarj/desarj ve kisa devre korumasi",DW01A SOT-23-6
+Board1_Power_Boost,"Q_OD, Q_OC, Q_W, Q_R, Q_G, Q_B",AO3400A N-Kanal Logic MOSFET (30V 5.7A),SOT-23,6,"2x ters-seri BMS + 4x RGBW PWM surucu",AO3400A SOT-23
+Board1_Power_Boost,"Q_PATH, Q_BST_HI",AO3401A P-Kanal Logic MOSFET,SOT-23,2,"Power-Path yuk ayirici + Boost tam kesme anahtari",AO3401A SOT-23
+Board1_Power_Boost,Q_BST_CTL,2N7002 N-Kanal MOSFET,SOT-23,1,"Q_BST_HI yuksek taraf surucusu",2N7002 SOT-23
+Board1_Power_Boost,U_BST,MT3608 1.2MHz Boost Konvertor,SOT-23-6_Handsoldering,1,"180k/10k ile 11.40V cikis, %90 verim",MT3608 SOT-23-6
+Board1_Power_Boost,L1,6.8 uH 5.5A Ekranli SMD Bobin,L_Taiyo-Yuden_NR-60xx_HandSoldering,1,"DCR<=35mOhm, Isat>=5.0A (NR6045 / CDRH6D28)",6.8uH 5A SMD Bobin
+Board1_Power_Boost,"D_PATH, D_BST",SS34 40V 3A Schottky Diyot,D_SMA_Handsoldering,2,"Power-Path ve 11.4V Boost dogrultucu",SS34 SMA
+Board2_MCU_UI,U_MCU,ATmega328P-AU,TQFP-32_7x7mm_P0.8mm,1,"Ana kontrolcu (3.3V, 8MHz)",ATMEGA328P-AU TQFP32
+Board2_MCU_UI,U_USB,CH340C USB-UART (Dahili Kristalli),SOIC-16_3.9x9.9mm_P1.27mm,1,"Harici kristal gerektirmez, DTR auto-reset",CH340C SOP-16
+Board2_MCU_UI,U_LDO,MCP1700T-3302E/TT 3.3V Dusuk-Iq LDO,SOT-23,1,"Iq=1.6uA MCU regulatoru (1=GND, 2=OUT, 3=IN)",MCP1700-3302E SOT-23
+Board2_MCU_UI,U_ULDO,XC6206P332MR 3.3V LDO,SOT-23,1,"Sadece USB takiliyken CH340C besler (pil modunda 0uA)",XC6206P332MR SOT-23
+Board2_MCU_UI,Y1,8.000 MHz HC-49S SMD Kristal,Crystal_SMD_HC49-SD,1,"Sicaklik kaymasiz UART zamanlamasi",8MHz HC49 SMD Kristal
+Board2_MCU_UI,D_RST,1N4148W Hizli Diyot,D_SOD-123,1,"DTR auto-reset pozitif darbe kenetleyici",1N4148W SOD-123
+Board2_MCU_UI,SW1..SW3,6x6mm SMD Taktil Buton,SW_SPST_B3S-1000,3,"Mode/Pwr, Speed, Anim butonlari",6x6 SMD Push Button
+Board2_MCU_UI,SW_ENC,EC11 Butonlu Rotary Encoder,RotaryEncoder_Alps_EC11E-Switch,1,"Parlaklik/renk kontrolu + basma anahtari",EC11 Rotary Encoder
+Board2_MCU_UI,D_BAT1..D_BAT5,0805 Yesil/Mavi SMD LED,LED_0805_2012Metric_HandSolder,5,"5 kademeli pil yuzde gostergesi (%20..%100)",0805 Yesil SMD LED
+Board2_MCU_UI,J_ICSP,2x3 Erkek Pin Header 2.54mm,PinHeader_2x03_P2.54mm_Vertical,1,"AVR ISP programlama portu",2x3 Erkek Header 2.54mm
+Board2_MCU_UI,"Passives (R/C)",Board 2 Direnc ve Kapasitor Seti (10k/100k/1k/2.2k/330R/10R/0R, 100nF/1uF/10uF/18pF),R_0805 / C_0805,24,"R_NTC_PU(10k 1%), R_AGND(0R), R_CHRG_PU/R_UWAKE2(100k), R_UWAKE1/R_RST(10k), R_RX/R_TX(1k), R_ENC_B/SW(2.2k), R_BL1..5(330R), R_AVCC(10R), C_LDO_IN/OUT(10uF), C_ULDO1/2(1uF), C_NTC/USB_DEC/DTR/DEC1/DEC2/AREF/AVCC(100nF), C_XT1/2(18pF)",0805 SMD Direnc/Kapasitor Seti
+Board2_MCU_UI,R_JMP (0603 SMD),0 Ohm SMD Kopru Direnci,R_0603_1608Metric (F.Cu),22,"Board 2 tek yuzlu F.Cu 0R SMD kopruler (0 via, 0 B.Cu yol)",0R 0603 SMD Direnc
+Board2_MCU_UI,R_JMP (0805 SMD),0 Ohm SMD Kopru Direnci,R_0805_2012Metric (F.Cu),23,"Board 2 tek yuzlu F.Cu 0R SMD kopruler (0 via, 0 B.Cu yol)",0R 0805 SMD Direnc
+Board2_MCU_UI,R_JMP (B.Cu Axial),0 Ohm 1/4W Eksenel Direnc (B.Cu tarafi),Resistor_THT:R_Axial_0R (B.Cu montaj, 0.6mm delik),12,"Board 2 arka yuzden (bakirsiz yuz) takilan eksenel 0R direnc kopruleri (R_JMP103, 134, 201..210)",0R 1/4W Eksenel Direnc
+Board3_LED_Thermal,DW1..DW12,2835 Sicak Beyaz SMD LED (3000K 0.5W CRI>80),LED_PLCC_2835_Handsoldering,12,"Vf=3.08V @ 90mA, F.Cu bakir sogutma kanadina lehimlenir",2835 0.5W 3000K SMD LED
+Board3_LED_Thermal,DRGB1..DRGB12,5050 RGB 3-Cipli 6-Pin SMD LED,LED_RGB_5050-6,12,"Bagimsiz 3 cip (R=2.0V, G/B=3.1V, 20mA/kanal)",direnc.net/rgb-3-cipli-smd-led
+Board3_LED_Thermal,RW1..RW4,24 Ohm %1 0.5W,R_1206_HandSolder,4,"Sicak beyaz seri kol direnci (P=0.195W < 0.5W)",24R 1206 0.5W SMD Direnc
+Board3_LED_Thermal,RR1..RR4,270 Ohm %1 0.25W,R_1206_HandSolder,4,"Kirmizi LED kol direnci (20mA)",270R 1206 SMD Direnc
+Board3_LED_Thermal,RG1..RG4,110 Ohm %1 0.25W,R_1206_HandSolder,4,"Yesil LED kol direnci (19.1mA)",110R 1206 SMD Direnc
+Board3_LED_Thermal,RB1..RB4,110 Ohm %1 0.25W,R_1206_HandSolder,4,"Mavi LED kol direnci (19.1mA)",110R 1206 SMD Direnc
+Board3_LED_Thermal,TH1,10k NTC Termistor %1 B=3950K,R_0805_HandSolder,1,"F.Cu sogutma bolgesinde termal kisma sensoru (60C baslangic)",10K NTC 0805 B3950
